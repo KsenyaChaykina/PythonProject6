@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="../css/bootstrap.min.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        .card-img-placeholder {
+            height: 225px;
+            background-color: #55595c;
+            color: #eceeef;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+        }
+    </style>
+    <title>catalog</title>
+</head>
+<body>
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-md-3 col-xl-2 px-sm-2 px-0 bg-dark text-white d-flex flex-column justify-content-between vh-100 border-end border-secondary">
+
+            <!-- Верхняя часть -->
+            <div class="d-flex flex-column align-items-center align-items-sm-start px-3 pt-4">
+                <a href="#" class="d-flex align-items-center pb-3 mb-md-0 me-md-auto text-decoration-none text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="32" class="d-block my-1"
+                         viewBox="0 0 118 94"
+                         role="img">
+                        <title>Bootstrap</title>
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                              d="M24.509 0c-6.733 0-11.715 5.893-11.492 12.284.214 6.14-.064 14.092-2.066 20.577C8.943 39.365 5.547 43.485 0 44.014v5.972c5.547.529 8.943 4.649 10.951 11.153 2.002 6.485 2.28 14.437 2.066 20.577C12.794 88.106 17.776 94 24.51 94H93.5c6.733 0 11.714-5.893 11.491-12.284-.214-6.14.064-14.092 2.066-20.577 2.009-6.504 5.396-10.624 10.943-11.153v-5.972c-5.547-.529-8.934-4.649-10.943-11.153-2.002-6.484-2.28-14.437-2.066-20.577C105.214 5.894 100.233 0 93.5 0H24.508zM80 57.863C80 66.663 73.436 72 62.543 72H44a2 2 0 01-2-2V24a2 2 0 012-2h18.437c9.083 0 15.044 4.92 15.044 12.474 0 5.302-4.01 10.049-9.119 10.88v.277C75.317 46.394 80 51.21 80 57.863zM60.521 28.34H49.948v14.934h8.905c6.884 0 10.68-2.772 10.68-7.727 0-4.643-3.264-7.207-9.012-7.207zM49.948 49.2v16.458H60.91c7.167 0 10.964-2.876 10.964-8.281 0-5.406-3.903-8.178-11.425-8.178H49.948z"
+                              fill="currentColor">
+                        </path>
+                    </svg>
+                    <span class="fs-4 d-none d-sm-inline fw-bold">  Меню</span>
+                </a>
+                <hr class="text-secondary w-100 mt-1 mb-3">
+
+                <div class="nav flex-column nav-pills w-100" id="v-pills-tab" role="tablist"
+                     aria-orientation="vertical">
+                    <button class="nav-link active text-start mb-1" id="v-pills-home-tab" data-bs-toggle="pill"
+                            data-bs-target="#v-pills-home" type="button" role="tab"><i
+                            class="bi bi-house-door me-2"></i>Главная
+                    </button>
+                    <button class="nav-link text-start mb-1 link-light" id="v-pills-categories-tab"
+                            data-bs-toggle="pill" data-bs-target="#v-pills-categories" type="button" role="tab"><i
+                            class="bi bi-grid me-2"></i>Категории
+                    </button>
+                    <button class="nav-link text-start mb-1 link-light" id="v-pills-orders-tab" data-bs-toggle="pill"
+                            data-bs-target="#v-pills-orders" type="button" role="tab"><i class="bi bi-table me-2"></i>Заказы
+                    </button>
+                    <button class="nav-link text-start mb-1 link-light" id="v-pills-contacts-tab" data-bs-toggle="pill"
+                            data-bs-target="#v-pills-contacts" type="button" role="tab"><i
+                            class="bi bi-person-circle me-2"></i>Контакты
+                    </button>
+                </div>
+            </div>
+
+            <!-- Нижняя часть -->
+            <div class="dropdown p-3 border-top border-secondary w-100">
+                <a href="#" class="d-flex align-items-center text-decoration-none dropdown-toggle text-white"
+                   id="dropdownUser" data-bs-toggle="dropdown" aria-expanded="false">
+                    <div class="bg-white text-dark rounded-circle d-flex align-items-center justify-content-center me-2"
+                         style="width: 32px; height: 32px;">
+                        <i class="bi bi-person-fill"></i>
+                    </div>
+                    <span class="d-none d-sm-inline">Пользователь</span>
+                </a>
+                <ul class="dropdown-menu dropdown-menu-dark shadow w-100" aria-labelledby="dropdownUser">
+                    <li><a class="dropdown-item" href="#profile">Профиль</a></li>
+                    <li>
+                        <hr class="dropdown-divider">
+                    </li>
+                    <li><a class="dropdown-item" href="#logout">Выход</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Главная страница -->
+        <div class="container my-5" style="max-width: 1000px;">
+            <h1 class="text-center mb-5 fw-normal">Каталог</h1>
+            <div class="row row-cols-1 row-cols-md-2 g-4">
+
+                <!-- Карточка 1 -->
+                <div class="col">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-img-placeholder">
+                            Thumbnail
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text text-secondary">This is a wider card with supporting text below as a
+                                natural lead-in to additional content. This content is a little bit longer.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <div class="btn-group">
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button>
+                                </div>
+                                <small class="text-muted">9 mins</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 2 -->
+                <div class="col">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-img-placeholder">
+                            Thumbnail
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text text-secondary">This is a wider card with supporting text below as a
+                                natural lead-in to additional content. This content is a little bit longer.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <div class="btn-group">
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button>
+                                </div>
+                                <small class="text-muted">9 mins</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 3 -->
+                <div class="col">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-img-placeholder">
+                            Thumbnail
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text text-secondary">This is a wider card with supporting text below as a
+                                natural lead-in to additional content. This content is a little bit longer.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <div class="btn-group">
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button>
+                                </div>
+                                <small class="text-muted">9 mins</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 4 -->
+                <div class="col">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-img-placeholder">
+                            Thumbnail
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text text-secondary">This is a wider card with supporting text below as a
+                                natural lead-in to additional content. This content is a little bit longer.</p>
+                            <div class="d-flex justify-content-between align-items-center mt-3">
+                                <div class="btn-group">
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">View</button>
+                                    <button type="button" class="btn btn-sm btn-outline-secondary">Edit</button>
+                                </div>
+                                <small class="text-muted">9 mins</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/js/bootstrap.bundle.min.js">
+</script>
+</body>
+</html>
